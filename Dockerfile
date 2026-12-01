@@ -4,7 +4,7 @@ FROM nginx:alpine
 RUN rm -rf /usr/share/nginx/html/*
 
 # Copy your HTML into nginx's web root
-COPY index.html /usr/share/nginx/html/index.html
+COPY . /usr/share/nginx/html/index.html
 
 # nginx listens on port 80
 EXPOSE 80
